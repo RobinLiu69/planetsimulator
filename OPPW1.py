@@ -11,7 +11,7 @@ import scipy.constants as constant
 #author:Robin, OSS
 
 
-# 戴志穎最高分
+# DOGDOG最高分
 # plane crash to mixed
 # xv:-1.9387063001704736,yv:2.8124067097745273
 # End game
